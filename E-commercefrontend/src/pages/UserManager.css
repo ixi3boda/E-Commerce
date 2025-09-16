@@ -1,0 +1,39 @@
+.usermanager-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.usermanager-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #f3a847;
+  padding-bottom: 8px;
+}
+
+.usermanager-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.status-msg {
+  font-size: 1rem;
+  color: #555;
+  margin: 12px 0;
+}
+
+.error-msg {
+  color: #d62828;
+  background: #fdeaea;
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin: 12px 0;
+  font-weight: 600;
+}

@@ -1,0 +1,65 @@
+.headbar {
+  height: 60px;
+  background-color: #232f3e;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.headbar-left{
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ff9900;
+  margin-left: 10px; 
+}
+
+.headbar-title{
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ff9900;
+  margin-left: 0px; 
+}
+
+.headbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px; 
+}
+
+.headbar-search {
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  font-size: 0.9rem;
+  width: 220px; 
+}
+
+.headbar-btn {
+  background-color: #37475a;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.headbar-btn:hover {
+  background-color: #485769;
+}
+
+.headbar-btn.logout {
+  background-color: #ff9900;
+  color: black;
+  font-weight: bold;
+}
+
+.headbar-btn.logout:hover {
+  background-color: #e68a00;
+}

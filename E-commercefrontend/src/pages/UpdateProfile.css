@@ -1,0 +1,87 @@
+.profile-container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 25px 30px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  font-family: "Amazon Ember", Arial, sans-serif;
+}
+
+.profile-header {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 10px;
+}
+
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.profile-form label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.profile-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.profile-form input:focus {
+  border-color: #febd69;
+  box-shadow: 0 0 4px rgba(254, 189, 105, 0.5);
+}
+
+.profile-pic-preview {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.profile-pic-preview img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ddd;
+}
+
+.profile-update-btn {
+  background-color: #ffd814;
+  border: 1px solid #fcd200;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #111;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.profile-update-btn:hover {
+  background-color: #f7ca00;
+}
+
+.profile-loading {
+  text-align: center;
+  font-size: 16px;
+  color: #555;
+}
+
+.profile-error {
+  text-align: center;
+  font-size: 16px;
+  color: #b12704;
+  font-weight: bold;
+}

@@ -1,0 +1,96 @@
+.product-container {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 16px;
+  margin: 12px;
+  max-width: 250px;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+}
+
+.product-name p {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.product-pic img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.product-price-before p {
+  text-decoration: line-through;
+  color: #888;
+  font-size: 0.9rem;
+  margin: 4px 0;
+}
+
+.product-discount p {
+  color: #e63946;
+  font-weight: bold;
+  font-size: 0.95rem;
+  margin: 4px 0;
+}
+
+.product-price-after p {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #2a9d8f;
+  margin: 6px 0;
+}
+
+.product-deliveryDays p {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 6px 0;
+}
+
+.product-stock p {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #f77f00;
+  margin-top: 6px;
+}
+
+.product-actions {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+.add-to-cart {
+  padding: 10px 15px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.add-to-cart:hover {
+  background-color: #45a049;
+}
+
+.out-of-stock {
+  padding: 10px 15px;
+  background-color: #ccc;
+  color: #555;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: not-allowed;
+}
+

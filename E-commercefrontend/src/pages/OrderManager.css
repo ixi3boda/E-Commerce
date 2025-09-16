@@ -1,0 +1,38 @@
+
+.orders-container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  font-family: "Amazon Ember", Arial, sans-serif;
+}
+
+.orders-container > * {
+  margin-bottom: 20px;
+}
+
+.orders-loading {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 500;
+  color: #555;
+}
+
+.orders-error {
+  text-align: center;
+  font-size: 16px;
+  color: #b12704; 
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+.orders-header {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 10px;
+}
